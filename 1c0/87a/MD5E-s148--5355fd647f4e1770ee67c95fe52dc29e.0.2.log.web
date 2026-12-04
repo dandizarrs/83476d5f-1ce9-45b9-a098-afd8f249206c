@@ -1,0 +1,8 @@
+1796358841s 1 https://dandiarchive.s3.amazonaws.com/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/extensions/templates/average/2.0.2?versionId=xyIIDtV3oHkvIQ4okYJQYIsRSuu5fx64
+1796358841s 1 https://api.dandiarchive.org/api/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/files?prefix=extensions%2Ftemplates%2Faverage%2F2.0.2&download=true
+1796358842s 1 https://dandiarchive.s3.amazonaws.com/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/extensions/templates/pencentile_1/0.0.2?versionId=CtuEviQe1i1PocjU6TTh1HsRiLOUJLds
+1796358842s 1 https://api.dandiarchive.org/api/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/files?prefix=extensions%2Ftemplates%2Fpencentile_1%2F0.0.2&download=true
+1796358843s 1 https://dandiarchive.s3.amazonaws.com/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/extensions/templates/pencentile_25/1.0.2?versionId=z5Thnde2.4SCxQej5Ipng1ibgKt.n5K4
+1796358843s 1 https://api.dandiarchive.org/api/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/files?prefix=extensions%2Ftemplates%2Fpencentile_25%2F1.0.2&download=true
+1796358845s 1 https://dandiarchive.s3.amazonaws.com/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/extensions/templates/pencentile_99/5.0.2?versionId=HwmTKNL7Dr.x2FbZfUM5LfMc4FoEqxO2
+1796358845s 1 https://api.dandiarchive.org/api/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/files?prefix=extensions%2Ftemplates%2Fpencentile_99%2F5.0.2&download=true

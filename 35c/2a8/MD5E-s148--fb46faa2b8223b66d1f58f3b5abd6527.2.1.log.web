@@ -1,0 +1,4 @@
+1796358841s 1 https://dandiarchive.s3.amazonaws.com/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/extensions/templates/average/4.2.1?versionId=Tpi4mNbmNlsLUKr6vKl6XdcArVOm7u5V
+1796358841s 1 https://api.dandiarchive.org/api/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/files?prefix=extensions%2Ftemplates%2Faverage%2F4.2.1&download=true
+1796358843s 1 https://dandiarchive.s3.amazonaws.com/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/extensions/templates/pencentile_1/4.2.1?versionId=IsoSTPdSzRS6pvx86j2mFYdsEA.i.5DY
+1796358843s 1 https://api.dandiarchive.org/api/zarr/83476d5f-1ce9-45b9-a098-afd8f249206c/files?prefix=extensions%2Ftemplates%2Fpencentile_1%2F4.2.1&download=true
